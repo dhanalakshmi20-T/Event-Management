@@ -1,0 +1,144 @@
+body{
+    margin:0px;
+}
+header{
+    position:absolute;
+    top:0px;
+    left:0px;
+    width:100%;
+    z-index: 2;
+    background-color: white;
+    padding: 10px;
+    position: fixed;
+    img{
+        border-radius: 50px;
+        margin-left: 40px;
+        margin-top: 6px;
+    }
+    p{
+        position: absolute;
+        font-size: 18px;
+        top:40px;
+        left:45px;
+    }
+}
+li{
+    display: inline;
+    margin-left: 15px;
+}
+ul{
+    margin-left: 300px;
+}
+.navbar{
+    position:absolute;
+    top:20px;
+
+}
+a{
+    text-decoration: none;
+    color:black;
+
+}
+a:hover{
+    color:brown;
+}
+.dropdown {
+    position: relative;
+    left:5px;
+}
+.dropdown-content {
+    display: none;
+    position:fixed;
+    background-color:white;
+    min-width: 150px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color:black;
+    padding: 12px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color:grey;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.pic{
+    filter:opacity(80%);
+    width:100%;
+    height:750px;
+    z-index: -1;
+    animation: photos 12s infinite;
+}
+@keyframes photos{
+    0%{background-image:url('https://www.thetamarindtree.in/wp-content/uploads/2024/09/SAL04106-1500x1000.jpg');}
+    25%{background-image:url('https://workik.com/staticassets/images/event%20cover%20photo.webp');}
+    50%{background-image:url('https://previews.123rf.com/images/viewapart/viewapart1802/viewapart180200014/95012377-concert-festival-event-with-dj-playing-music-at-after-party-entertainment-and-nightlife-concept.jpg');}
+    75%{background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9H3oZIauhKjnB2309n2m8VSYEhyyKMSEvgA&s');}
+    100%{background-image:url('https://receptionflipflops.com/cdn/shop/articles/Wedding_Arch_Beach_header.jpg?v=1672295754');}
+}
+.text{
+    color: white;
+    font-size: 60px;
+    font-weight: bold;
+    width: 700px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+    position: absolute;
+    left: 100px;
+    top: 450px;
+    transform: scale(1.2);
+    transition: all 5s ease-in-out;
+}
+video{
+    margin-left: 400px;
+    width: 700px;
+    height: 500px;
+}
+button>a{
+    text-decoration: none;
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    background-color: blueviolet;
+    border-radius: 20px;
+    position: absolute;
+    top: 650px;
+    left: 200px;
+}
+.event{
+    h1{
+        display:flex;
+        justify-content: center;
+        font-size: 35px;
+    }
+    p{
+        font-size: 20px;
+        text-align: justify;
+    }
+}
+.img1{
+    margin-left: 80px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    border: none;
+    border-radius: 20px;
+}
+.img1:hover{
+    transform: scale(1.2);
+}
+.foot{
+    display:flex;
+    justify-content: space-around;
+    a{
+        font-size: 15px;
+    }
+    background-color: lightgray;
+    font-size: 20px;
+}
+.contact{
+    width: 300px;
+}

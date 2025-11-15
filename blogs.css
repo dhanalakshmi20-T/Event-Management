@@ -1,0 +1,116 @@
+body{
+    margin:0px;
+}
+header{
+    position:absolute;
+    top:0px;
+    left:0px;
+    width:100%;
+    z-index: 2;
+    color: white;
+    img{
+        border-radius: 50px;
+        margin-left: 50px;
+        margin-top: 6px;
+    }
+    p{
+        position: absolute;
+        font-size: 18px;
+        top:40px;
+        left:45px;
+    }
+}
+li{
+    display: inline;
+    margin-left: 15px;
+}
+ul{
+    margin-left: 300px;
+}
+.navbar{
+    position:absolute;
+    top:20px;
+
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    color:brown;
+}
+.dropdown {
+    position: relative;
+    left:5px;
+}
+.dropdown-content {
+    display: none;
+    position:fixed;
+    background-color:white;
+    min-width: 150px;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color:black;
+    padding: 12px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color:grey;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.places{
+    margin-top: 50px;
+    border: none;
+    border: 1px solid lightgrey;
+    border-radius: 20px;
+    width: 350px;
+    display: flex;
+    padding: 20px;
+    display: block;
+    background-color: antiquewhite;
+}
+.places>a>img{
+    border-radius: 20px;
+}
+.places>a{
+    text-decoration: none;
+    color: black;
+}
+.plan{
+    display: flex;
+    justify-content: space-around;
+}
+hr{
+    color: lightgrey;
+}
+.my{
+    font-size: 18px;
+    margin-left: 60px;
+    margin-top: 60px;
+}
+a:hover{
+    color: chocolate;
+}
+.myh2{
+    background-color: lightgrey;
+}
+.foot{
+    display:flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    a{
+        font-size: 15px;
+        color: black;
+    }
+    background-color: lightgray;
+    font-size: 20px;
+}
+.contact{
+    width: 300px;
+}
